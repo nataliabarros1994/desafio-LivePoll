@@ -1,0 +1,23 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Introduction" />
+
+# LivePoll — Component library
+
+This Storybook is the source of truth for every reusable UI block in LivePoll.
+
+## Tree
+
+- **UI primitives** — shadcn-style atoms: Button, Input, Textarea, Select, Card, Badge, Skeleton, Progress, Spinner, Dialog, Segmented.
+- **Layout** — Container, Header, Footer, PageHeader, ThemeToggle.
+- **Feedback** — EmptyState, ErrorState, LoadingSpinner.
+- **Poll domain** — StatusBadge, PollProgressBar, PollCard, PollCardSkeleton, PollFilters, PollGrid, PollHeader, PollStats, VoteOption, PollResults, EmptyPollState.
+- **Forms** — FormField, CreatePollForm.
+
+Use the theme toolbar (top of the canvas) to flip between **light** and **dark** modes.
+
+## Conventions
+
+- Each component ships at least one default story plus a state-by-state matrix when relevant.
+- Story args reuse the same fixtures as our Vitest tests (`src/tests/fixtures/`). One change updates both worlds.
+- Avoid Storybook-only mocks — if a component needs data, build a fixture in `src/tests/fixtures/`.

@@ -1,0 +1,12 @@
+/**
+ * Optional theme overrides.
+ *
+ * `globals.css` (in src/app/) owns the default light/dark token sets.
+ * Use this file for tenant-specific or experimental themes you want to apply
+ * via a `data-theme="..."` attribute on `<html>`.
+ *
+ * Example:
+ *   [data-theme="brand-emerald"] {
+ *     --primary: 152 76% 36%;
+ *   }
+ */
